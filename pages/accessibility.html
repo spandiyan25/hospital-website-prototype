@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Accessibility | Aarogya Multispeciality Hospital</title>
+<meta name="description" content="Accessibility of this website and of the hospital building: WCAG 2.2 AA targets, keyboard navigation, text size and contrast controls, step-free access and wheelchair availability.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#0B2341">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aarogya Multispeciality Hospital">
+<meta property="og:title" content="Accessibility | Aarogya Multispeciality Hospital">
+<meta property="og:description" content="Accessibility of this website and of the hospital building: WCAG 2.2 AA targets, keyboard navigation, text size and contrast controls, step-free access and wheelchair availability.">
+<meta property="og:image" content="../assets/images/brand/og-card.svg">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/svg+xml" href="../assets/images/brand/favicon.svg">
+<link rel="canonical" href="accessibility.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap">
+
+<link rel="stylesheet" href="../css/design-system.css">
+<link rel="stylesheet" href="../css/global.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/pages.css">
+<link rel="stylesheet" href="../css/animations.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body data-page="contact">
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="site-header-wrap" id="site-header-wrap"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <p class="eyebrow">Accessibility</p>
+      <h1>This website and this building</h1>
+      <p>Two different things, both of which matter. What has been done, what has not been tested, and how to tell us when something does not work.</p>
+    </div>
+  </section>
+  
+  <section class="section">
+    <div class="container container-narrow legal-body">
+      <h2>This website</h2>
+      <p>The site targets <strong>WCAG 2.2 level AA</strong>. What has been built in:</p>
+      <ul>
+        <li>A skip-to-content link as the first focusable element on every page.</li>
+        <li>Semantic landmarks, one <code>h1</code> per page and a logical heading order.</li>
+        <li>Visible focus indicators on every interactive element, at a 3:1 minimum contrast.</li>
+        <li>Full keyboard operation — mega menus, the mobile drawer, the booking calendar, tabs,
+        accordions, carousels, dialogs and the lightbox all work without a mouse, with focus trapped
+        inside dialogs and returned on close.</li>
+        <li>Form fields with associated labels, inline error messages announced through
+        <code>role="alert"</code>, and <code>aria-invalid</code> on fields that fail validation.</li>
+        <li>Alternative text on every meaningful image; decorative images marked as such.</li>
+        <li>Respect for the operating system’s <em>reduce motion</em> setting — scroll reveals,
+        the hero transition and count-up animations are all suppressed.</li>
+        <li>A text-size control (three steps) and a high-contrast mode in the utility bar, both of which
+        persist across pages.</li>
+        <li>Tables with captions and scoped header cells.</li>
+        <li>Touch targets of at least 44&nbsp;&times;&nbsp;44&nbsp;CSS pixels throughout.</li>
+        <li>No information conveyed by colour alone.</li>
+      </ul>
+
+      <h2>What has not been verified</h2>
+      <p>Being specific about this matters more than claiming compliance:</p>
+      <ul>
+        <li><strong>No screen-reader testing has been carried out</strong> with NVDA, JAWS or VoiceOver.
+        The markup is written to be accessible; that is not the same as being tested with the software
+        patients actually use.</li>
+        <li>No automated accessibility audit (axe, Lighthouse) has been run against the built pages.</li>
+        <li>No testing with users who have disabilities.</li>
+        <li>Tamil content has not been checked with a Tamil-language screen reader.</li>
+      </ul>
+      <p>All four belong in the production phase, and the first is the one we would prioritise.</p>
+
+      <h2>The hospital building</h2>
+      <ul>
+        <li>Step-free entry with ramp access at the main and emergency entrances.</li>
+        <li>Wheelchairs available at the entrance; ask at reception on arrival.</li>
+        <li>Accessible washrooms on the ground floor and in the outpatient block.</li>
+        <li>Lifts to every patient floor, with braille and audio floor indication.</li>
+        <li>Reserved parking close to the entrance.</li>
+        <li>A feeding and nappy-change room near the outpatient waiting area.</li>
+        <li>A quiet waiting area outside the intensive care units.</li>
+        <li>Staff assistance with mobility and between departments during checkups.</li>
+      </ul>
+
+      <h2>Communication support</h2>
+      <ul>
+        <li>Consultations in Tamil or English; consent and discharge instructions explained in the
+        patient’s own language as a matter of policy.</li>
+        <li>Written instructions in Tamil on request.</li>
+        <li>A relative or interpreter is welcome at any consultation.</li>
+        <li>A chaperone is offered for any examination.</li>
+      </ul>
+
+      <h2>Tell us when something does not work</h2>
+      <p>If any part of this website or the hospital is difficult to use, tell us what you were trying to
+      do and what got in the way. Specific reports are far more useful than general ones, and we would
+      rather hear about it than not.</p>
+      <div class="cluster mt-6" id="a11y-contact"></div>
+
+      <div class="demo-note mt-10">
+        <div><strong>This is a prototype.</strong> The accessibility claims above describe what has been
+        implemented in the prototype code. They are not a formal conformance statement, and no
+        third-party audit has been carried out.</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div id="footer-mount"></div>
+<div id="drawer-mount"></div>
+<div id="chrome-extras"></div>
+
+<script src="../js/config.js"></script>
+<script src="../js/mock-data.js"></script>
+<script src="../js/components.js"></script>
+<script src="../js/translations.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/appointments.js"></script>
+<script src="../js/doctors.js"></script>
+<script src="../js/packages.js"></script>
+<script src="../js/pages.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

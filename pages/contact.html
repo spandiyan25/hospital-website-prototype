@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact Us | Aarogya Multispeciality Hospital</title>
+<meta name="description" content="Contact Aarogya Multispeciality Hospital, Kumarapalayam: emergency and appointment numbers, address, directions, outpatient and visiting hours, enquiry and feedback forms.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#0B2341">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aarogya Multispeciality Hospital">
+<meta property="og:title" content="Contact Us | Aarogya Multispeciality Hospital">
+<meta property="og:description" content="Contact Aarogya Multispeciality Hospital, Kumarapalayam: emergency and appointment numbers, address, directions, outpatient and visiting hours, enquiry and feedback forms.">
+<meta property="og:image" content="../assets/images/brand/og-card.svg">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/svg+xml" href="../assets/images/brand/favicon.svg">
+<link rel="canonical" href="contact.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap">
+
+<link rel="stylesheet" href="../css/design-system.css">
+<link rel="stylesheet" href="../css/global.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/pages.css">
+<link rel="stylesheet" href="../css/animations.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body data-page="contact">
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="site-header-wrap" id="site-header-wrap"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <p class="eyebrow">Contact us</p>
+      <h1>How to reach us, and who to ask</h1>
+      <p>Emergency and appointment lines are answered around the clock. Written enquiries are acknowledged within two working days.</p>
+    </div>
+  </section>
+  
+  <section class="section">
+    <div class="container">
+      <div class="contact-layout">
+        <div>
+          <div class="stack" id="contact-tiles"></div>
+          <div class="map-embed mt-6">
+            <img src="../assets/images/brand/map.svg"
+                 alt="Schematic placeholder map showing the hospital location in Kumarapalayam, Tamil Nadu"
+                 width="1200" height="820">
+            <div class="map-embed__overlay" id="map-overlay"></div>
+          </div>
+          <div class="panel panel--sunk mt-6">
+            <h2 style="font-size:var(--fs-h4)">Getting here</h2>
+            <ul class="check-list mt-4" id="getting-here"></ul>
+          </div>
+        </div>
+
+        <div>
+          <div class="panel" id="enquiry">
+            <h2 style="font-size:var(--fs-h3)">Send an enquiry</h2>
+            <p class="text-sm muted mt-2">For appointments, estimates, insurance questions or anything
+            else. This is a demonstration form — nothing is emailed anywhere.</p>
+
+            <div class="alert alert-success mt-6" id="enquiry-success" hidden>
+              <div><strong data-i18n="form.sent">Thank you — your message has been recorded</strong>
+              <p class="text-xs mt-2" data-i18n="form.sentText">This is a demonstration form. Nothing was
+              sent to the hospital.</p>
+              <p class="text-xs mt-2">It is visible in the admin dashboard under Contact enquiries, which
+              shows how the hospital would triage written enquiries.</p></div>
+            </div>
+
+            <form class="mt-6" data-demo-form="enquiry" data-success-target="enquiry-success" novalidate>
+              <div class="form-grid">
+                <div class="field span-2" data-validate="name">
+                  <label class="field__label" for="e-name">
+                    <span data-i18n="form.yourName">Your name</span>
+                    <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="e-name" name="name" type="text" required autocomplete="name">
+                  <p class="field__error" role="alert"></p>
+                </div>
+                <div class="field" data-validate="mobile">
+                  <label class="field__label" for="e-mobile">
+                    <span data-i18n="form.yourMobile">Mobile number</span>
+                    <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="e-mobile" name="mobile" type="tel" required
+                         inputmode="numeric" autocomplete="tel">
+                  <p class="field__error" role="alert"></p>
+                </div>
+                <div class="field" data-validate="email">
+                  <label class="field__label" for="e-email" data-i18n="form.yourEmail">Email address</label>
+                  <input class="input" id="e-email" name="email" type="email" autocomplete="email">
+                  <p class="field__hint" data-i18n="form.optional">Optional</p>
+                  <p class="field__error" role="alert"></p>
+                </div>
+                <div class="field span-2" data-validate="required">
+                  <label class="field__label" for="e-subject">
+                    <span data-i18n="form.subject">Subject</span>
+                    <span class="req" aria-hidden="true">*</span></label>
+                  <select class="select" id="e-subject" name="subject" required>
+                    <option value="">Please choose</option>
+                    <option>Appointment or consultation</option>
+                    <option>Treatment cost estimate</option>
+                    <option>Insurance or cashless treatment</option>
+                    <option>Reports and records</option>
+                    <option>Billing question</option>
+                    <option>Feedback or complaint</option>
+                    <option>Careers</option>
+                    <option>Something else</option>
+                  </select>
+                  <p class="field__error" role="alert"></p>
+                </div>
+                <div class="field span-2" data-validate="required">
+                  <label class="field__label" for="e-message">
+                    <span data-i18n="form.message">Message</span>
+                    <span class="req" aria-hidden="true">*</span></label>
+                  <textarea class="textarea" id="e-message" name="message" required></textarea>
+                  <p class="field__error" role="alert"></p>
+                </div>
+              </div>
+              <div class="field mt-5" data-validate="checked">
+                <label class="check"><input type="checkbox" name="consent" required>
+                  <span>I understand this is a demonstration form and that no message is sent to any
+                  hospital.</span></label>
+                <p class="field__error" role="alert"></p>
+              </div>
+              <div class="form-actions">
+                <button class="btn btn-accent" type="submit">
+                  <span data-i18n="btn.submit">Submit</span></button>
+              </div>
+            </form>
+          </div>
+
+          <div class="panel mt-6" id="feedback">
+            <h2 style="font-size:var(--fs-h3)">Patient feedback</h2>
+            <p class="text-sm muted mt-2">Read by the medical director’s office. Complaints are
+            acknowledged within 48 hours and answered in writing.</p>
+
+            <div class="alert alert-success mt-6" id="feedback-success" hidden>
+              <div><strong>Thank you for the feedback</strong>
+              <p class="text-xs mt-2">Recorded in this browser only, and visible in the admin dashboard
+              under Patient feedback.</p></div>
+            </div>
+
+            <form class="mt-6" data-demo-form="feedback" data-success-target="feedback-success" novalidate>
+              <div class="form-grid">
+                <div class="field" data-validate="name">
+                  <label class="field__label" for="fb-name">Your name
+                    <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="fb-name" name="name" type="text" required>
+                  <p class="field__error" role="alert"></p>
+                </div>
+                <div class="field" data-validate="mobile">
+                  <label class="field__label" for="fb-mobile">Mobile number
+                    <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="fb-mobile" name="mobile" type="tel" required inputmode="numeric">
+                  <p class="field__error" role="alert"></p>
+                </div>
+                <div class="field span-2" data-validate="required">
+                  <label class="field__label" for="fb-dept">Which department or service?
+                    <span class="req" aria-hidden="true">*</span></label>
+                  <select class="select" id="fb-dept" name="department" required></select>
+                  <p class="field__error" role="alert"></p>
+                </div>
+                <div class="field span-2" data-validate="required">
+                  <label class="field__label" for="fb-rating">How was your experience?
+                    <span class="req" aria-hidden="true">*</span></label>
+                  <select class="select" id="fb-rating" name="rating" required>
+                    <option value="">Please choose</option>
+                    <option>Very good</option><option>Good</option><option>Acceptable</option>
+                    <option>Poor</option><option>Very poor</option>
+                  </select>
+                  <p class="field__error" role="alert"></p>
+                </div>
+                <div class="field span-2" data-validate="required">
+                  <label class="field__label" for="fb-message">Your feedback
+                    <span class="req" aria-hidden="true">*</span></label>
+                  <textarea class="textarea" id="fb-message" name="message" required></textarea>
+                  <p class="field__error" role="alert"></p>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button class="btn btn-outline" type="submit">Send feedback</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div id="footer-mount"></div>
+<div id="drawer-mount"></div>
+<div id="chrome-extras"></div>
+
+<script src="../js/config.js"></script>
+<script src="../js/mock-data.js"></script>
+<script src="../js/components.js"></script>
+<script src="../js/translations.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/appointments.js"></script>
+<script src="../js/doctors.js"></script>
+<script src="../js/packages.js"></script>
+<script src="../js/pages.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Health Checkup Packages | Aarogya Multispeciality Hospital</title>
+<meta name="description" content="Eight preventive health checkup packages with demonstration pricing: basic, comprehensive, executive, cardiac, diabetes, women’s wellness, senior citizen and annual preventive screening. Compare up to three side by side.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#0B2341">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aarogya Multispeciality Hospital">
+<meta property="og:title" content="Health Checkup Packages | Aarogya Multispeciality Hospital">
+<meta property="og:description" content="Eight preventive health checkup packages with demonstration pricing: basic, comprehensive, executive, cardiac, diabetes, women’s wellness, senior citizen and annual preventive screening. Compare up to three side by side.">
+<meta property="og:image" content="../assets/images/brand/og-card.svg">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/svg+xml" href="../assets/images/brand/favicon.svg">
+<link rel="canonical" href="health-packages.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap">
+
+<link rel="stylesheet" href="../css/design-system.css">
+<link rel="stylesheet" href="../css/global.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/pages.css">
+<link rel="stylesheet" href="../css/animations.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body data-page="packages">
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="site-header-wrap" id="site-header-wrap"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <p class="eyebrow">Health checkup packages</p>
+      <h1>Find it before it finds you</h1>
+      <p>Diabetes, kidney disease, fatty liver and early coronary disease are all common here and all silent until they are advanced. These packages exist to catch them while something can still be done.</p>
+    </div>
+  </section>
+  
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar mb-8" id="compare">
+        <div class="filter-bar__row">
+          <div class="field">
+            <label class="field__label" for="pkg-q">Search packages or tests</label>
+            <div class="input-wrap">
+              <input class="input input-search" id="pkg-q" type="search"
+                     placeholder="For example: heart, thyroid, women" aria-label="Search packages">
+            </div>
+          </div>
+          <div class="field">
+            <label class="field__label" for="pkg-fasting">Fasting</label>
+            <select class="select" id="pkg-fasting">
+              <option value="">Any</option>
+              <option value="yes">Fasting required</option>
+              <option value="no">No fasting</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="pkg-sort">Sort by</label>
+            <select class="select" id="pkg-sort">
+              <option value="price-asc">Price, lowest first</option>
+              <option value="price-desc">Price, highest first</option>
+              <option value="tests">Most tests included</option>
+              <option value="name">Name, A to Z</option>
+            </select>
+          </div>
+        </div>
+        <div class="filter-bar__foot">
+          <p class="result-count" id="pkg-count" role="status" aria-live="polite"></p>
+          <p class="text-xs muted">Tick <strong>Compare</strong> on up to three packages to see them
+          side by side.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="pkg-grid"></div>
+
+      <div class="panel panel--sunk mt-10">
+        <h2 style="font-size:var(--fs-h3)">How a checkup visit runs</h2>
+        <div class="grid grid-4 mt-6">
+          <div><p class="eyebrow eyebrow--plain">Step 1</p><h3 style="font-size:var(--fs-h4)">Book</h3>
+            <p class="text-sm muted">Choose a package and a morning slot. Fasting packages are
+            scheduled early so you are not waiting without food.</p></div>
+          <div><p class="eyebrow eyebrow--plain">Step 2</p><h3 style="font-size:var(--fs-h4)">Samples</h3>
+            <p class="text-sm muted">Blood and urine collection first, then breakfast is provided
+            before the remaining tests.</p></div>
+          <div><p class="eyebrow eyebrow--plain">Step 3</p><h3 style="font-size:var(--fs-h4)">Tests</h3>
+            <p class="text-sm muted">Imaging, ECG and any cardiac or lung function testing, with staff
+            guiding you between departments.</p></div>
+          <div><p class="eyebrow eyebrow--plain">Step 4</p><h3 style="font-size:var(--fs-h4)">Review</h3>
+            <p class="text-sm muted">A physician goes through every result with you — included in the
+            package price, not an extra consultation.</p></div>
+        </div>
+      </div>
+
+      <div class="demo-note mt-8">
+        <div><strong>Demonstration prices and contents.</strong> Package pricing, test lists and
+        preparation instructions are illustrative and pending clinical review. No claim is made about
+        what any package will or will not detect.</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="compare-tray" id="compare-tray" role="region" aria-label="Package comparison"></div>
+
+</main>
+
+<div id="footer-mount"></div>
+<div id="drawer-mount"></div>
+<div id="chrome-extras"></div>
+
+<script src="../js/config.js"></script>
+<script src="../js/mock-data.js"></script>
+<script src="../js/components.js"></script>
+<script src="../js/translations.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/appointments.js"></script>
+<script src="../js/doctors.js"></script>
+<script src="../js/packages.js"></script>
+<script src="../js/pages.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

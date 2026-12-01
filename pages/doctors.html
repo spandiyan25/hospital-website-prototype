@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Find a Doctor — Aarogya Multispeciality Hospital</title>
+<meta name="description" content="Search 27 consultants across 21 departments by name, speciality, availability, language and gender. See qualifications, experience and the next available consultation before you book.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#0B2341">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aarogya Multispeciality Hospital">
+<meta property="og:title" content="Find a Doctor — Aarogya Multispeciality Hospital">
+<meta property="og:description" content="Search 27 consultants across 21 departments by name, speciality, availability, language and gender. See qualifications, experience and the next available consultation before you book.">
+<meta property="og:image" content="../assets/images/brand/og-card.svg">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/svg+xml" href="../assets/images/brand/favicon.svg">
+<link rel="canonical" href="doctors.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap">
+
+<link rel="stylesheet" href="../css/design-system.css">
+<link rel="stylesheet" href="../css/global.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/pages.css">
+<link rel="stylesheet" href="../css/animations.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body data-page="doctors">
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="site-header-wrap" id="site-header-wrap"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <p class="eyebrow">Find a Doctor</p>
+      <h1>Search by name, speciality, availability or language</h1>
+      <p>Every consultant’s qualifications, experience, languages and next free slot are shown before you book. All filters are optional — the full panel is listed by default.</p>
+    </div>
+  </section>
+  
+  <section class="section">
+    <div class="container">
+
+      <div class="filter-bar mb-8">
+        <div class="input-wrap">
+          <input class="input input-search" id="f-q" type="search"
+                 placeholder="Search by doctor name, speciality or area of expertise"
+                 data-i18n-attr="placeholder:doc.search" aria-label="Search consultants">
+          <button class="input-wrap__clear" type="button" id="f-q-clear" aria-label="Clear search"></button>
+        </div>
+
+        <div class="filter-bar__row">
+          <div class="field">
+            <label class="field__label" for="f-spec" data-i18n="doc.speciality">Speciality</label>
+            <select class="select" id="f-spec"></select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="f-avail" data-i18n="doc.availability">Availability</label>
+            <select class="select" id="f-avail">
+              <option value="" data-i18n="doc.anyDay">Any day</option>
+              <option value="today" data-i18n="doc.today">Available today</option>
+              <option value="tomorrow" data-i18n="doc.tomorrow">Available tomorrow</option>
+              <option value="week" data-i18n="doc.thisWeek">Available this week</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="f-lang" data-i18n="doc.language">Language spoken</label>
+            <select class="select" id="f-lang"></select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="f-gender" data-i18n="doc.gender">Doctor’s gender</label>
+            <select class="select" id="f-gender">
+              <option value="" data-i18n="doc.all">All</option>
+              <option value="female" data-i18n="doc.female">Female</option>
+              <option value="male" data-i18n="doc.male">Male</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="f-sort" data-i18n="doc.sort">Sort by</label>
+            <select class="select" id="f-sort">
+              <option value="exp-desc" data-i18n="doc.sortExp">Most experienced first</option>
+              <option value="exp-asc" data-i18n="doc.sortExpAsc">Least experienced first</option>
+              <option value="name" data-i18n="doc.sortName">Name, A to Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-bar__foot">
+          <p class="result-count" id="doctor-count" role="status" aria-live="polite"></p>
+          <div class="cluster">
+            <div class="cluster cluster-sm" id="active-filters"></div>
+            <button class="btn btn-ghost btn-sm" type="button" id="f-clear">
+              <span data-i18n="btn.clearFilters">Clear filters</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="doctor-grid"></div>
+
+      <div class="demo-note mt-10">
+        <div><strong>All 27 consultant profiles are fictional demonstration data.</strong> Names,
+        qualifications, biographies, experience and schedules were created for this prototype and must
+        be replaced with the hospital’s real panel before launch.</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div id="footer-mount"></div>
+<div id="drawer-mount"></div>
+<div id="chrome-extras"></div>
+
+<script src="../js/config.js"></script>
+<script src="../js/mock-data.js"></script>
+<script src="../js/components.js"></script>
+<script src="../js/translations.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/appointments.js"></script>
+<script src="../js/doctors.js"></script>
+<script src="../js/packages.js"></script>
+<script src="../js/pages.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

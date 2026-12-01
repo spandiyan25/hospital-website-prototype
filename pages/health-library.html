@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Health Library | Aarogya Multispeciality Hospital</title>
+<meta name="description" content="Health articles written by our clinicians: chest pain warning signs, diabetes complication screening, stroke recognition, antenatal care, kidney stones, knee pain, dengue and inhaler technique.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#0B2341">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aarogya Multispeciality Hospital">
+<meta property="og:title" content="Health Library | Aarogya Multispeciality Hospital">
+<meta property="og:description" content="Health articles written by our clinicians: chest pain warning signs, diabetes complication screening, stroke recognition, antenatal care, kidney stones, knee pain, dengue and inhaler technique.">
+<meta property="og:image" content="../assets/images/brand/og-card.svg">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/svg+xml" href="../assets/images/brand/favicon.svg">
+<link rel="canonical" href="health-library.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap">
+
+<link rel="stylesheet" href="../css/design-system.css">
+<link rel="stylesheet" href="../css/global.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/pages.css">
+<link rel="stylesheet" href="../css/animations.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body data-page="library">
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="site-header-wrap" id="site-header-wrap"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <p class="eyebrow">Health library</p>
+      <h1>The questions patients actually ask</h1>
+      <p>Written by our consultants in answer to what comes up in the consulting room — not search-engine filler. Every clinical article is marked as pending clinical review in this prototype.</p>
+    </div>
+  </section>
+  
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar mb-8">
+        <div class="input-wrap">
+          <input class="input input-search" id="lib-q" type="search"
+                 placeholder="Search articles, symptoms or conditions" aria-label="Search articles">
+        </div>
+        <div class="cluster" id="lib-cats"></div>
+        <div class="filter-bar__foot">
+          <p class="result-count" id="lib-count" role="status" aria-live="polite"></p>
+          <button class="btn btn-ghost btn-sm" type="button" id="lib-clear">
+            <span data-i18n="btn.clearFilters">Clear filters</span></button>
+        </div>
+      </div>
+      <div class="grid grid-3" id="lib-grid"></div>
+    </div>
+  </section>
+
+</main>
+
+<div id="footer-mount"></div>
+<div id="drawer-mount"></div>
+<div id="chrome-extras"></div>
+
+<script src="../js/config.js"></script>
+<script src="../js/mock-data.js"></script>
+<script src="../js/components.js"></script>
+<script src="../js/translations.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/appointments.js"></script>
+<script src="../js/doctors.js"></script>
+<script src="../js/packages.js"></script>
+<script src="../js/pages.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

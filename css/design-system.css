@@ -1,0 +1,197 @@
+/* ==========================================================================
+   DESIGN SYSTEM — Tokens
+   Aarogya Multispeciality Hospital prototype
+   Single source of truth for colour, type, space, radius, shadow, motion.
+   Brand colours are also mirrored in js/config.js and written onto :root at
+   runtime so the client can rebrand from one JS object.
+   ========================================================================== */
+
+:root {
+  /* ---------- Brand palette ---------- */
+  --c-navy-900: #061626;
+  --c-navy-800: #0B2341;   /* deep medical navy — primary brand */
+  --c-navy-700: #14355C;
+  --c-navy-600: #1F4876;
+  --c-navy-200: #B9C8D8;
+  --c-navy-050: #EDF2F7;
+
+  --c-teal-800: #065C66;
+  --c-teal-700: #0E7C86;   /* premium teal — primary action */
+  --c-teal-600: #119AA4;
+  --c-teal-200: #A8D8DC;
+  --c-teal-050: #E6F4F5;
+
+  --c-gold-700: #9A7B3C;
+  --c-gold-600: #C8A560;   /* champagne accent — sparingly */
+  --c-gold-200: #EADCBE;
+  --c-gold-050: #FBF6EC;
+
+  /* ---------- Neutrals ---------- */
+  --c-ink: #142536;
+  --c-ink-soft: #3C4F62;
+  --c-muted: #5F7488;
+  --c-muted-light: #8699A9;
+  --c-line: #DFE7EE;
+  --c-line-strong: #C3D0DB;
+  --c-surface: #FFFFFF;
+  --c-surface-alt: #F4F8FA;
+  --c-surface-sunk: #ECF2F6;
+
+  /* ---------- Status ---------- */
+  --c-emergency: #B3261E;
+  --c-emergency-dark: #8C1C16;
+  --c-emergency-050: #FCEDEC;
+  --c-success: #1C7A5A;
+  --c-success-050: #E8F5F0;
+  --c-warn: #9A6400;
+  --c-warn-050: #FDF4E3;
+  --c-info: var(--c-teal-700);
+
+  /* ---------- Semantic aliases (what components actually use) ---------- */
+  --brand-primary: var(--c-navy-800);
+  --brand-accent: var(--c-teal-700);
+  --brand-gold: var(--c-gold-600);
+  --bg-page: var(--c-surface-alt);
+  --bg-card: var(--c-surface);
+  --text-strong: var(--c-ink);
+  --text-body: var(--c-ink-soft);
+  --text-muted: var(--c-muted);
+  --border: var(--c-line);
+  --focus-ring: var(--c-teal-600);
+
+  /* ---------- Typography ---------- */
+  --font-display: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-tamil: 'Noto Sans Tamil', 'Latha', 'Nirmala UI', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, monospace;
+
+  /* Fluid type scale — 1.200 minor third, clamped */
+  --fs-display: clamp(2.5rem, 1.6rem + 3.6vw, 4.25rem);
+  --fs-h1: clamp(2rem, 1.45rem + 2.2vw, 3.125rem);
+  --fs-h2: clamp(1.625rem, 1.3rem + 1.3vw, 2.375rem);
+  --fs-h3: clamp(1.3125rem, 1.16rem + 0.6vw, 1.75rem);
+  --fs-h4: clamp(1.125rem, 1.06rem + 0.26vw, 1.3125rem);
+  --fs-lead: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
+  --fs-body: 1rem;
+  --fs-sm: 0.9375rem;
+  --fs-xs: 0.8125rem;
+  --fs-eyebrow: 0.75rem;
+
+  --lh-tight: 1.1;
+  --lh-snug: 1.25;
+  --lh-normal: 1.55;
+  --lh-relaxed: 1.7;
+
+  --ls-display: -0.025em;
+  --ls-heading: -0.015em;
+  --ls-eyebrow: 0.14em;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-extrabold: 800;
+
+  /* ---------- Spacing — 4px base ---------- */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.25rem;
+  --s-6: 1.5rem;
+  --s-7: 2rem;
+  --s-8: 2.5rem;
+  --s-9: 3rem;
+  --s-10: 4rem;
+  --s-11: 5rem;
+  --s-12: 6.5rem;
+
+  --section-y: clamp(3.25rem, 2rem + 5vw, 6.5rem);
+  --gutter: clamp(1.125rem, 0.5rem + 2.5vw, 2.5rem);
+  --maxw: 1280px;
+  --maxw-narrow: 760px;
+  --maxw-wide: 1480px;
+
+  /* ---------- Radius — restrained, editorial ---------- */
+  --r-xs: 3px;
+  --r-sm: 5px;
+  --r-md: 8px;
+  --r-lg: 12px;
+  --r-pill: 999px;
+
+  /* ---------- Elevation ---------- */
+  --sh-xs: 0 1px 2px rgba(11, 35, 65, 0.05);
+  --sh-sm: 0 1px 3px rgba(11, 35, 65, 0.07), 0 1px 2px rgba(11, 35, 65, 0.04);
+  --sh-md: 0 4px 12px -2px rgba(11, 35, 65, 0.09), 0 2px 4px -2px rgba(11, 35, 65, 0.05);
+  --sh-lg: 0 14px 34px -10px rgba(11, 35, 65, 0.16), 0 4px 10px -4px rgba(11, 35, 65, 0.07);
+  --sh-xl: 0 28px 64px -18px rgba(11, 35, 65, 0.24), 0 8px 20px -8px rgba(11, 35, 65, 0.1);
+  --sh-focus: 0 0 0 3px rgba(17, 154, 164, 0.32);
+
+  /* ---------- Motion ---------- */
+  --t-fast: 140ms;
+  --t-base: 220ms;
+  --t-slow: 420ms;
+  --t-slower: 900ms;
+  --ease-out: cubic-bezier(0.22, 0.75, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.5, 0, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+
+  /* ---------- Layering ---------- */
+  --z-base: 1;
+  --z-sticky: 60;
+  --z-header: 70;
+  --z-megamenu: 75;
+  --z-drawer: 85;
+  --z-emergency: 88;
+  --z-modal: 95;
+  --z-toast: 98;
+  --z-skip: 100;
+
+  /* ---------- Layout metrics set by JS ---------- */
+  --header-h: 128px;
+  --bottombar-h: 0px;
+
+  /* ---------- Gradients (used sparingly) ---------- */
+  --grad-navy: linear-gradient(145deg, #0B2341 0%, #11314F 55%, #0A2944 100%);
+  --grad-teal: linear-gradient(135deg, #0E7C86 0%, #119AA4 100%);
+  --grad-veil: linear-gradient(90deg, rgba(6, 22, 38, 0.93) 0%, rgba(6, 22, 38, 0.74) 45%, rgba(6, 22, 38, 0.18) 100%);
+  --grad-hairline: linear-gradient(90deg, var(--c-teal-600), var(--c-gold-600));
+}
+
+/* ---------- Accessibility: larger text mode (utility-bar control) ---------- */
+html[data-textsize="lg"] { font-size: 112.5%; }
+html[data-textsize="xl"] { font-size: 125%; }
+
+/* ---------- Accessibility: high-contrast mode ---------- */
+html[data-contrast="high"] {
+  --text-body: #0A1521;
+  --text-muted: #2B3B4A;
+  --border: #7A8C9B;
+  --c-line: #7A8C9B;
+  --c-line-strong: #46596B;
+  --bg-page: #FFFFFF;
+  --c-surface-alt: #FFFFFF;
+  --c-surface-sunk: #F0F3F5;
+  --brand-accent: #04616A;
+  --c-teal-700: #04616A;
+  --c-muted: #2B3B4A;
+}
+html[data-contrast="high"] a { text-decoration: underline; }
+html[data-contrast="high"] .btn { border-width: 2px; }
+
+/* ---------- Tamil typography ---------- */
+html[lang="ta"] body { font-family: var(--font-tamil); }
+html[lang="ta"] h1, html[lang="ta"] h2, html[lang="ta"] h3,
+html[lang="ta"] h4, html[lang="ta"] .display {
+  font-family: var(--font-tamil);
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+/* Tamil glyphs are taller and words longer: loosen leading, allow wrapping,
+   and step the largest sizes down so translated headlines do not break layout. */
+html[lang="ta"] { --fs-display: clamp(2rem, 1.3rem + 2.6vw, 3.25rem); }
+html[lang="ta"] { --fs-h1: clamp(1.75rem, 1.3rem + 1.7vw, 2.5rem); }
+html[lang="ta"] { --ls-eyebrow: 0.06em; }
+html[lang="ta"] .btn,
+html[lang="ta"] .nav-link { letter-spacing: 0; }
+html[lang="ta"] [data-i18n] { overflow-wrap: anywhere; }

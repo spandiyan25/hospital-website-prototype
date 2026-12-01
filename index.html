@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aarogya Multispeciality Hospital, Kumarapalayam — Advanced care, close to home</title>
+<meta name="description" content="A 220-bed multispeciality hospital in Kumarapalayam, Tamil Nadu: 21 clinical departments, 24-hour emergency and trauma care, intensive care and diagnostics. Book an appointment or find a doctor online. Demonstration prototype.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#0B2341">
+<meta name="author" content="Aarogya Multispeciality Hospital (demonstration)">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aarogya Multispeciality Hospital">
+<meta property="og:title" content="Aarogya Multispeciality Hospital, Kumarapalayam">
+<meta property="og:description" content="21 clinical departments, 24-hour emergency and trauma care, intensive care and diagnostics — built in Kumarapalayam so families in the Erode–Namakkal belt can be treated close to home.">
+<meta property="og:image" content="assets/images/brand/og-card.svg">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/svg+xml" href="assets/images/brand/favicon.svg">
+<link rel="canonical" href="index.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap">
+
+<link rel="stylesheet" href="css/design-system.css">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body data-page="home">
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="site-header-wrap" id="site-header-wrap"></div>
+
+<main id="main">
+
+  <!-- ============================= HERO ============================= -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__media" aria-hidden="true">
+      <div class="hero__slide is-active">
+        <img src="assets/images/hero/hero-1.svg" alt="" width="1920" height="1080" data-eager>
+      </div>
+      <div class="hero__slide">
+        <img src="assets/images/hero/hero-2.svg" alt="" width="1920" height="1080">
+      </div>
+      <div class="hero__slide">
+        <img src="assets/images/hero/hero-3.svg" alt="" width="1920" height="1080">
+      </div>
+      <div class="hero__veil"></div>
+    </div>
+
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="eyebrow" id="hero-eyebrow" data-i18n="hero.eyebrow">Multispeciality hospital · Kumarapalayam</p>
+        <h1 class="hero__title" id="hero-title" data-i18n="hero.title">Specialist care that no longer needs a two-hour journey</h1>
+        <p class="hero__text" id="hero-text" data-i18n="hero.text">21 clinical departments, a 24-hour emergency and trauma service, intensive care and a diagnostic block — built in Kumarapalayam so families in the Erode–Namakkal belt can be treated close to home.</p>
+
+        <div class="hero__actions">
+          <a class="btn btn-accent btn-lg" href="pages/appointment.html" id="hero-cta1">
+            <span data-i18n="hero.cta1">Book an Appointment</span>
+          </a>
+          <a class="btn btn-on-dark btn-lg" href="pages/doctors.html" id="hero-cta2">
+            <span data-i18n="hero.cta2">Find a Doctor</span>
+          </a>
+        </div>
+
+        <div class="hero__emergency" id="hero-emergency"></div>
+      </div>
+
+      <aside class="hero__panel" aria-label="Hospital at a glance">
+        <p class="hero__panel-title" data-i18n="hero.panelTitle">At a glance</p>
+        <div class="hero__panel-stats" id="hero-stats"></div>
+        <div id="hero-panel-rows"></div>
+      </aside>
+    </div>
+
+    <div class="hero__controls">
+      <div class="hero__dots" role="group" aria-label="Choose a background image">
+        <button class="hero__dot" type="button" aria-current="true" aria-label="Background image 1"></button>
+        <button class="hero__dot" type="button" aria-current="false" aria-label="Background image 2"></button>
+        <button class="hero__dot" type="button" aria-current="false" aria-label="Background image 3"></button>
+      </div>
+      <button class="hero__pause" type="button" aria-pressed="false"></button>
+    </div>
+  </section>
+
+  <!-- ======================= QUICK PATIENT ACTIONS ======================= -->
+  <section class="quick-actions" aria-labelledby="qa-title">
+    <div class="container">
+      <h2 class="sr-only" id="qa-title" data-i18n="qa.title">How can we help today?</h2>
+      <div class="quick-actions__grid" id="quick-actions"></div>
+    </div>
+  </section>
+
+  <!-- ====================== CENTRES OF EXCELLENCE ====================== -->
+  <section class="section" aria-labelledby="coe-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow" data-i18n="sec.coe">Centres of Excellence</p>
+        <h2 id="coe-title">Where we have concentrated our specialists and equipment</h2>
+        <p data-i18n="sec.coeText">Six services where we have concentrated our specialists, equipment and theatre time.</p>
+      </div>
+      <div class="coe-grid" id="coe-grid" data-reveal-children></div>
+      <div class="cluster mt-8">
+        <a class="btn btn-outline" href="pages/specialities.html">
+          All departments, A to Z
+        </a>
+        <a class="btn-link" href="pages/facilities.html">See the facilities behind them</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FEATURED DOCTORS ========================= -->
+  <section class="section section--alt" aria-labelledby="doc-title">
+    <div class="container">
+      <div class="between mb-8">
+        <div class="section-head" style="margin-bottom:0" data-reveal>
+          <p class="eyebrow" data-i18n="sec.doctors">Meet our consultants</p>
+          <h2 id="doc-title">Qualifications and availability, before you book</h2>
+          <p data-i18n="sec.doctorsText">Qualifications, experience, languages spoken and the next available consultation — before you book.</p>
+        </div>
+        <div class="carousel__nav">
+          <button class="carousel__btn" type="button" data-carousel-prev aria-label="Previous consultants"></button>
+          <button class="carousel__btn" type="button" data-carousel-next aria-label="Next consultants"></button>
+        </div>
+      </div>
+
+      <div class="carousel" id="doctor-carousel" data-min="320" tabindex="0" role="group" aria-label="Featured consultants">
+        <div class="carousel__viewport">
+          <div class="carousel__track" id="doctor-track"></div>
+        </div>
+        <div class="carousel__dots"></div>
+      </div>
+
+      <div class="cluster mt-8">
+        <a class="btn btn-primary" href="pages/doctors.html">
+          Search all consultants
+        </a>
+        <span class="badge badge-demo" data-i18n="lbl.demoData">Demonstration data</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== ABOUT THE HOSPITAL ======================== -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="editorial">
+        <div data-reveal="right">
+          <p class="eyebrow" data-i18n="sec.about">About the hospital</p>
+          <h2 id="about-title">Built because the alternative was a two-hour drive</h2>
+          <p class="lead" id="about-long"></p>
+          <blockquote class="quote-band mt-8" id="about-quote"></blockquote>
+          <div class="cluster mt-8">
+            <a class="btn btn-outline" href="pages/about.html">About the hospital</a>
+            <a class="btn-link" href="pages/quality.html">Quality and patient safety</a>
+          </div>
+        </div>
+        <div class="editorial__media" data-reveal="scale">
+          <div class="editorial__badge">
+            <span class="editorial__badge-value" id="about-badge-value">—</span>
+            <span class="editorial__badge-label" id="about-badge-label"></span>
+          </div>
+          <div class="editorial__media-main">
+            <img src="assets/images/facility/exterior.svg" alt="Placeholder illustration of the hospital exterior" width="1200" height="800">
+          </div>
+          <div class="editorial__media-inset">
+            <img src="assets/images/facility/consult.svg" alt="Placeholder illustration of a consultation room" width="1200" height="800">
+          </div>
+        </div>
+      </div>
+
+      <div class="vm-grid mt-12" id="vision-mission"></div>
+    </div>
+  </section>
+
+  <!-- ========================== STATISTICS BAND ========================== -->
+  <section class="section stats-band" aria-labelledby="stats-title">
+    <div class="container">
+      <h2 class="sr-only" id="stats-title" data-i18n="sec.stats">The hospital in numbers</h2>
+      <div class="stats-band__inner" id="stats-band" data-reveal-children></div>
+      <p class="text-xs mt-8" style="color:#8699A9">
+        Figures marked <span class="badge badge-demo">demo</span> are demonstration placeholders for this
+        prototype and are not verified claims. The hospital supplies substantiated figures before launch.
+      </p>
+    </div>
+  </section>
+
+  <!-- ====================== INFRASTRUCTURE SHOWCASE ====================== -->
+  <section class="section section--alt" aria-labelledby="infra-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow" data-i18n="sec.infra">Inside the hospital</p>
+        <h2 id="infra-title">The facilities behind the services</h2>
+        <p data-i18n="sec.infraText">The facilities behind the services — theatres, intensive care, diagnostics and patient areas.</p>
+      </div>
+
+      <div class="infra-layout">
+        <ul class="infra-list" id="infra-tabs" role="tablist" aria-label="Hospital facilities"></ul>
+        <div>
+          <div class="infra-stage" id="infra-stage"></div>
+          <div class="panel panel--tight mt-4" id="infra-caption"></div>
+        </div>
+      </div>
+
+      <div class="cluster mt-8">
+        <a class="btn btn-outline" href="pages/facilities.html">All facilities</a>
+        <a class="btn-link" href="pages/gallery.html">Hospital gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= HEALTH PACKAGES ========================= -->
+  <section class="section" id="packages" aria-labelledby="pkg-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow" data-i18n="sec.packages">Health checkup packages</p>
+        <h2 id="pkg-title">Find it before it finds you</h2>
+        <p data-i18n="sec.packagesText">Preventive screening designed around the conditions that are common here, and silent until they are advanced.</p>
+      </div>
+      <div class="grid grid-3" id="pkg-home" data-reveal-children></div>
+      <div class="cluster mt-8">
+        <a class="btn btn-primary" href="pages/health-packages.html">All eight packages, with comparison</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== TESTIMONIALS ========================== -->
+  <section class="section section--sunk" aria-labelledby="test-title">
+    <div class="container">
+      <div class="between mb-8">
+        <div class="section-head" style="margin-bottom:0" data-reveal>
+          <p class="eyebrow" data-i18n="sec.testimonials">In our patients’ words</p>
+          <h2 id="test-title">What patients have told us</h2>
+        </div>
+        <div class="carousel__nav">
+          <button class="carousel__btn" type="button" data-carousel-prev aria-label="Previous testimonials"></button>
+          <button class="carousel__btn" type="button" data-carousel-next aria-label="Next testimonials"></button>
+        </div>
+      </div>
+
+      <div class="carousel" id="testimonial-carousel" data-min="360" tabindex="0" role="group" aria-label="Patient testimonials">
+        <div class="carousel__viewport">
+          <div class="carousel__track" id="testimonial-track"></div>
+        </div>
+        <div class="carousel__dots"></div>
+      </div>
+
+      <div class="demo-note mt-8">
+        <span aria-hidden="true"></span>
+        <div><strong>Clearly labelled demonstration testimonials.</strong> These are written for the
+        prototype to show the layout. They are not real patients and must be replaced with consented,
+        verifiable testimonials before launch.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== INSURANCE AND CASHLESS ===================== -->
+  <section class="section" id="insurance" aria-labelledby="ins-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow" data-i18n="sec.insurance">Insurance and cashless treatment</p>
+        <h2 id="ins-title">Know what is covered before you are admitted</h2>
+        <p>The insurance desk raises pre-authorisation for planned procedures and confirms the approved
+        amount, the exclusions and your own share in writing — before you proceed.</p>
+      </div>
+      <div class="logo-wall" id="insurance-wall" data-reveal-children></div>
+      <div class="cluster mt-8">
+        <a class="btn btn-outline" href="pages/insurance.html">How cashless treatment works</a>
+      </div>
+      <div class="demo-note mt-6" id="insurance-disclaimer"></div>
+    </div>
+  </section>
+
+  <!-- ========================= HEALTH LIBRARY ========================= -->
+  <section class="section section--alt" aria-labelledby="lib-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow" data-i18n="sec.library">Health library</p>
+        <h2 id="lib-title">Written by our clinicians, for our patients</h2>
+        <p data-i18n="sec.libraryText">Written by our clinicians to answer the questions patients actually ask in the consulting room.</p>
+      </div>
+      <div class="cluster mb-6" id="library-chips"></div>
+      <div class="grid grid-3" id="library-grid" data-reveal-children></div>
+      <div class="cluster mt-8">
+        <a class="btn btn-outline" href="pages/health-library.html">All health articles</a>
+        <a class="btn-link" href="pages/news.html">Hospital news and updates</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== LOCATION AND CONTACT ====================== -->
+  <section class="section" id="location" aria-labelledby="loc-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow" data-i18n="sec.location">Visiting the hospital</p>
+        <h2 id="loc-title">Where we are, and when</h2>
+      </div>
+      <div class="contact-layout">
+        <div class="stack" id="contact-tiles" data-reveal-children></div>
+        <div data-reveal="scale">
+          <div class="map-embed">
+            <img src="assets/images/brand/map.svg" alt="Schematic placeholder map showing the hospital location in Kumarapalayam, Tamil Nadu" width="1200" height="820">
+            <div class="map-embed__overlay" id="map-overlay"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ CTA BAND ============================ -->
+  <section class="section cta-band" aria-labelledby="cta-title">
+    <div class="container cta-band__inner">
+      <div class="cta-band__text">
+        <h2 id="cta-title">Not sure which department you need?</h2>
+        <p>Start with General Medicine. The physician will work up the problem and refer you onward —
+        which usually costs less and takes less time than guessing at a speciality.</p>
+      </div>
+      <div class="cta-band__actions">
+        <a class="btn btn-light btn-lg" href="pages/appointment.html?spec=general-medicine">
+          Book with General Medicine
+        </a>
+        <a class="btn btn-on-dark btn-lg" href="pages/contact.html">Ask us a question</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div id="footer-mount"></div>
+<div id="drawer-mount"></div>
+<div id="chrome-extras"></div>
+
+<script src="js/config.js"></script>
+<script src="js/mock-data.js"></script>
+<script src="js/components.js"></script>
+<script src="js/translations.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/appointments.js"></script>
+<script src="js/doctors.js"></script>
+<script src="js/packages.js"></script>
+<script src="js/home.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
